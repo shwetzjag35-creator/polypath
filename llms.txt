@@ -1,0 +1,22 @@
+# PolyPath
+> Beginner language learning guides.
+
+- [Learn a New Language: Free Beginner Guides](https://www.example.com/): Free beginner guides for 14 languages, with study methods, phrases and a quiz.
+- [Benefits of Learning a Second Language](https://www.example.com/why.html): How a new language helps with jobs, study, travel and confidence.
+- [Best Language Learning Methods for Beginners](https://www.example.com/methods.html): Spaced repetition, shadowing, active recall and a daily study routine for beginners.
+- [Learn English for Beginners: Phrases and Plan](https://www.example.com/english.html): Beginner English phrases, interview-friendly sentences and a first-week plan.
+- [Learn Hindi for Beginners: Script and Phrases](https://www.example.com/hindi.html): Learn Devanagari basics and everyday Hindi phrases.
+- [Learn Marathi for Beginners: Basic Phrases](https://www.example.com/marathi.html): Beginner Marathi phrases, script tips and a first-week plan.
+- [Learn Tamil for Beginners: Basic Phrases](https://www.example.com/tamil.html): Beginner Tamil phrases, script tips and a first-week plan.
+- [Learn Telugu for Beginners: Basic Phrases](https://www.example.com/telugu.html): Beginner Telugu phrases, script tips and a first-week plan.
+- [Learn Gujarati for Beginners: Basic Phrases](https://www.example.com/gujarati.html): Beginner Gujarati phrases, script tips and a first-week plan.
+- [Learn Punjabi for Beginners: Basic Phrases](https://www.example.com/punjabi.html): Beginner Punjabi phrases, script tips and a first-week plan.
+- [Learn Korean for Beginners: Basic Phrases](https://www.example.com/korean.html): Beginner Korean phrases, script tips and a first-week plan.
+- [Learn Japanese for Beginners: Hiragana First](https://www.example.com/japanese.html): Start Japanese with hiragana, katakana and everyday phrases.
+- [Learn Chinese (Mandarin) for Beginners: Basic Phrases](https://www.example.com/chinese.html): Beginner Chinese (Mandarin) phrases, script tips and a first-week plan.
+- [Learn Taiwanese Mandarin for Beginners: Basic Phrases](https://www.example.com/taiwanese-mandarin.html): Beginner Taiwanese Mandarin phrases, script tips and a first-week plan.
+- [Learn German for Beginners: Basic Phrases](https://www.example.com/german.html): Beginner German phrases, script tips and a first-week plan.
+- [Learn Spanish for Beginners: Basic Phrases](https://www.example.com/spanish.html): Basic Spanish phrases, pronunciation tips and a first-week plan.
+- [Learn French for Beginners: Basic Phrases](https://www.example.com/french.html): Basic French phrases, sound tips and a first-week plan.
+- [Language Quiz for Beginners](https://www.example.com/quiz.html): A five-question quiz on greetings and study methods.
+- [Contact and Language Learning FAQ](https://www.example.com/contact.html): Send a question about language learning and read quick answers.
